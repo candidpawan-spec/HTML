@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Block property */
+header {
+    display: block;
+    background-color: lightblue;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation menu */
+nav {
+    background-color: black;
+}
+
+/* Float property */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    float: left;
+}
+
+/* Inline-block property */
+nav ul li a {
+    display: inline-block;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+}
+
+/* Hover effect */
+nav ul li a:hover {
+    background-color: green;
+}
+
+/* Clear property */
+.clear {
+    clear: both;
+}
+
+/* Content section */
+.content {
+    display: block;
+    padding: 30px;
+}
+
+/* Inline property */
+.inline {
+    display: inline;
+    color: red;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    display: block;
+    background-color: lightblue;
+    text-align: center;
+    padding: 10px;
+}

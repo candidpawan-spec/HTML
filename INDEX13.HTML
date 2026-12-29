@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student ID Card</title>
+
+    <style>
+        body {
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            padding: 30px;
+        }
+
+        .id-card {
+            width: 300px;
+            background-color: white;
+            border: 2px solid #5368a8;
+            border-radius: 15px;
+            padding: 15px;
+        }
+
+        .header {
+            background-color: #5368c5;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .header h2 {
+            margin: 5px;
+        }
+
+        .header p {
+            margin: 8px;
+            font-size: 13px;
+        }
+
+        .photo {
+            width: 90px;
+            height: 120px;
+            border: 2px solid #5368a8;
+            border-radius: 8px;
+            margin: 15px auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        .details {
+            margin-top: 15px;
+        }
+
+        .row {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 5px;
+            border-bottom: 1px solid #ddd;
+            font-size: 15px;
+        }
+
+        .row strong {
+            color: #5368a8;
+        }
+
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            margin-top: 20px;
+        }
+
+        .sample {
+            text-align: center;
+            color: red;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="id-card">
+
+        <div class="header">
+            <h2>ABES COLLEGE</h2>
+            <p>Ghaziabad, Uttar Pradesh</p>
+            <h3>STUDENT ID CARD</h3>
+        </div>
+
+        <img src="c:\Users\kumar\OneDrive\PAWAN KUMAR\Pictures\Saved Pictures\pawan.jpg"
+             alt="Student Photo"
+             class="photo">
+
+        <div class="details">
+
+            <div class="row">
+                <strong>Name:</strong>
+                <span>PAWAN KUMAR</span>
+            </div>
+
+            <div class="row">
+                <strong>ADMISSION NO:</strong>
+                <span>2026B15310229</span>
+            </div>
+
+            <div class="row">
+                <strong>Course:</strong>
+                <span>B.Tech CSE</span>
+            </div>
+
+            <div class="row">
+                <strong>Year:</strong>
+                <span>First Year</span>
+            </div>
+
+            <div class="row">
+                <strong>Session:</strong>
+                <span>2026-2030</span>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <span>Valid Till: 2030</span>
+            <span>Authorized Signature</span>
+        </div>
+
+        <div class="sample">
+            SAMPLE ID CARD
+        </div>
+
+    </div>
+
+</body>
+</html>
