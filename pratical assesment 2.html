@@ -1,0 +1,127 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title> 
+
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            color: black;
+        }
+
+        h2 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        form {
+            background-color: white;
+            width: 450px;
+            margin: 30px auto;
+            padding: 25px;
+            border: 2px solid darkblue;
+            border-radius: 10px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0 15px 0;
+            border: 1px solid gray;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"] {
+            width: auto;
+            margin: 10px;
+        }
+
+        input[type="file"] {
+            border: none;
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: royalblue;
+        }
+
+        button[type="reset"] {
+            background-color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>STUDENT REGISTRATION FORM</h2>
+
+    <form>
+
+        <label>Student Name:</label>
+        <input type="text" name="studentname"
+               placeholder="Enter your full name" required>
+
+        <label>Email Address:</label>
+        <input type="email" name="email"
+               placeholder="Enter your email" required>
+
+        <label>Mobile Number:</label>
+        <input type="tel" name="mobile"
+               placeholder="Enter mobile number"
+               maxlength="10" required>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob">
+
+        <label>Select Course:</label>
+        <select name="course">
+            <option value="">--Select B.Tech Specialization--</option>
+            <option>CSE</option>
+            <option>CSE (AI & ML)</option>
+            <option>CSE (Data Science)</option>
+            <option>CSE (Cyber Security)</option>
+            <option>Information Technology</option>
+            <option>Electronics and Communication</option>
+            <option>Mechanical Engineering</option>
+            <option>Civil Engineering</option>
+        </select>
+
+        <label>Address:</label>
+        <textarea name="address" rows="4"
+                  placeholder="Enter your address"></textarea>
+
+        <label>Upload Photograph:</label>
+        <input type="file" name="photo" accept="image/*">
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
+<!-- Pawan kumar AND ADMISSION NO 2026B15310229 -->
